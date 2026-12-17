@@ -1,0 +1,1237 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth dark">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Devansh.indocsmedia — Global Full-Stack Web Developer &amp; Zero-Burn MVP Builder</title>
+  <meta name="description"
+    content="Devansh Harivanshi builds custom Next.js &amp; Supabase web apps, 48-hour MVP drafts (Recrutify), and AI-powered startup tools (Pascel) for global clients (US, UK, EU, UAE &amp; India). 100% code ownership &amp; $0/mo starter infrastructure." />
+  <meta name="keywords"
+    content="Devansh Harivanshi, Freelance Web Developer International, Next.js Developer, Supabase Developer, 48-Hour MVP Builder, AI Web Development, GoToGo Travel Solutions, Infyplus Consulting, Indocs Media Finance, Pascel, Recrutify" />
+  <meta name="author" content="Devansh Harivanshi" />
+  <meta name="robots" content="index, follow" />
+  <meta name="theme-color" content="#10b981" />
+
+  <!-- Open Graph (WhatsApp, LinkedIn, Facebook) -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Devansh Harivanshi — Web Developer &amp; AI-Accelerated Systems Builder" />
+  <meta property="og:description"
+    content="4 years of experience helping global founders &amp; teams go from manual chaos to live web apps in days—with 100% code ownership and $0/mo starter infra." />
+  <meta property="og:locale" content="en_US" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Devansh Harivanshi — Web Developer &amp; AI-Accelerated Systems Builder" />
+  <meta name="twitter:description"
+    content="4 years of web dev experience. Custom client websites, 2-day MVP drafts, Supabase &amp; Next.js systems." />
+
+  <!-- Structured Data (JSON-LD) for Google Search -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Devansh Harivanshi",
+    "jobTitle": "Web Developer & AI-Accelerated Systems Builder",
+    "email": "mailto:devanshbusinesswork@gmail.com",
+    "telephone": "+91-99108-92766",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "New Delhi",
+      "addressCountry": "IN"
+    },
+    "worksFor": {
+      "@type": "Organization",
+      "name": "Indocs Media"
+    },
+    "alumniOf": {
+      "@type": "Organization",
+      "name": "Infyplus Consulting",
+      "url": "https://infyplus.com"
+    },
+    "knowsAbout": ["Next.js", "TypeScript", "Tailwind CSS", "Supabase", "PostgreSQL", "Vercel", "AI-Accelerated Prototyping", "SEO"]
+  }
+  </script>
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap"
+    rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'system-ui', '-apple-system', 'sans-serif'],
+            mono: ['JetBrains Mono', 'monospace'],
+          },
+        },
+      },
+    };
+  </script>
+  <style>
+    body {
+      font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    }
+
+    .grid-bg {
+      background-image: radial-gradient(rgba(16, 185, 129, 0.14) 1px, transparent 1px);
+      background-size: 26px 26px;
+    }
+
+    .dark .grid-bg {
+      background-image: radial-gradient(rgba(16, 185, 129, 0.12) 1px, transparent 1px);
+    }
+
+    .glass-card {
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+    }
+
+    @keyframes fadeSlideUp {
+      from {
+        opacity: 0;
+        transform: translateY(10px);
+      }
+
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .animate-fade-up {
+      animation: fadeSlideUp 0.28s ease-out forwards;
+    }
+  </style>
+</head>
+
+<body
+  class="bg-slate-50 text-slate-900 dark:bg-zinc-950 dark:text-zinc-100 antialiased selection:bg-emerald-500/30 selection:text-emerald-200 transition-colors duration-200 overflow-x-hidden">
+
+  <!-- Toast Notification -->
+  <div id="toast"
+    class="fixed bottom-5 right-5 z-50 hidden items-center gap-2.5 rounded-xl bg-zinc-900 text-white dark:bg-emerald-500 dark:text-zinc-950 px-4 py-3 text-sm font-medium shadow-xl border border-zinc-700/60 dark:border-emerald-400">
+    <i data-lucide="check-circle-2" class="w-4 h-4 shrink-0"></i>
+    <span id="toast-msg">Copied to clipboard</span>
+  </div>
+
+  <!-- Navbar -->
+  <header
+    class="sticky top-0 z-40 border-b border-slate-200/80 dark:border-zinc-800/80 bg-white/80 dark:bg-zinc-950/80 glass-card">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-3">
+      <a href="#top" class="flex items-center gap-2.5 font-bold tracking-tight text-base sm:text-lg shrink-0">
+        <span
+          class="w-8 h-8 rounded-lg bg-emerald-500/15 border border-emerald-500/30 text-emerald-600 dark:text-emerald-400 flex items-center justify-center font-mono text-sm">DR</span>
+        <span>Devansh<span class="text-emerald-600 dark:text-emerald-400">.dev</span></span>
+      </a>
+
+      <nav class="hidden md:flex items-center gap-5 text-sm font-medium text-slate-600 dark:text-zinc-400">
+        <a href="#transformation" class="hover:text-emerald-600 dark:hover:text-emerald-400 transition-colors">Before /
+          After</a>
+        <a href="#projects" class="hover:text-emerald-600 dark:hover:text-emerald-400 transition-colors">Projects</a>
+        <a href="#process" class="hover:text-emerald-600 dark:hover:text-emerald-400 transition-colors">Process</a>
+        <a href="#edge" class="hover:text-emerald-600 dark:hover:text-emerald-400 transition-colors">AI + Stack</a>
+        <a href="#contact" class="hover:text-emerald-600 dark:hover:text-emerald-400 transition-colors">Contact</a>
+      </nav>
+
+      <div class="flex items-center gap-2">
+        <button id="theme-toggle" type="button" aria-label="Toggle color theme"
+          class="p-2 rounded-lg border border-slate-200 dark:border-zinc-800 text-slate-600 dark:text-zinc-300 hover:bg-slate-100 dark:hover:bg-zinc-900 transition-colors">
+          <i data-lucide="sun" class="w-4 h-4 hidden dark:block"></i>
+          <i data-lucide="moon" class="w-4 h-4 block dark:hidden"></i>
+        </button>
+        <a href="https://wa.me/919910892766" target="_blank" rel="noopener noreferrer"
+          class="hidden sm:inline-flex items-center gap-1.5 px-3.5 py-2 rounded-lg bg-emerald-600 hover:bg-emerald-500 text-white text-xs sm:text-sm font-semibold transition-colors shadow-sm">
+          <i data-lucide="message-circle" class="w-4 h-4"></i>
+          <span>WhatsApp</span>
+        </a>
+        <button id="mobile-menu-btn" type="button" aria-label="Open navigation menu"
+          class="md:hidden p-2 rounded-lg border border-slate-200 dark:border-zinc-800 text-slate-700 dark:text-zinc-300">
+          <i data-lucide="menu" class="w-5 h-5"></i>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Nav Drawer -->
+    <div id="mobile-menu"
+      class="hidden md:hidden border-t border-slate-200 dark:border-zinc-800 bg-white dark:bg-zinc-950 px-4 py-3 space-y-2 text-sm font-medium">
+      <a href="#transformation"
+        class="block py-2 text-slate-700 dark:text-zinc-300 hover:text-emerald-500 mobile-nav-link">Before / After</a>
+      <a href="#projects"
+        class="block py-2 text-slate-700 dark:text-zinc-300 hover:text-emerald-500 mobile-nav-link">Projects</a>
+      <a href="#process"
+        class="block py-2 text-slate-700 dark:text-zinc-300 hover:text-emerald-500 mobile-nav-link">Process</a>
+      <a href="#edge" class="block py-2 text-slate-700 dark:text-zinc-300 hover:text-emerald-500 mobile-nav-link">AI +
+        Stack</a>
+      <a href="#contact"
+        class="block py-2 text-slate-700 dark:text-zinc-300 hover:text-emerald-500 mobile-nav-link">Contact</a>
+      <a href="https://wa.me/919910892766" target="_blank" rel="noopener noreferrer"
+        class="flex items-center justify-center gap-2 w-full py-2.5 rounded-lg bg-emerald-600 text-white font-semibold">
+        <i data-lucide="message-circle" class="w-4 h-4"></i>
+        <span>Chat on WhatsApp</span>
+      </a>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="relative grid-bg border-b border-slate-200/80 dark:border-zinc-800/80">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 py-14 sm:py-20">
+        <!-- Freelance Availability Pill -->
+        <div
+          class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-emerald-500/10 border border-emerald-500/25 text-emerald-700 dark:text-emerald-400 text-xs font-semibold mb-7">
+          <span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
+          <span>Freelance Web Developer • Available for Client Projects</span>
+        </div>
+
+        <div class="grid lg:grid-cols-12 gap-10 items-center">
+          <div class="lg:col-span-7 space-y-6">
+            <div class="flex flex-wrap items-center gap-2.5 text-xs font-mono">
+              <span
+                class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-emerald-500/10 text-emerald-700 dark:text-emerald-400 border border-emerald-500/25">
+                <span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
+                4 Years Web Dev Experience
+              </span>
+              <span
+                class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-cyan-500/10 text-cyan-700 dark:text-cyan-400 border border-cyan-500/25">
+                1 Yr @ Infyplus Consulting
+              </span>
+              <span
+                class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-slate-200 dark:bg-zinc-800 text-slate-700 dark:text-zinc-300">
+                <i data-lucide="globe-2" class="w-3.5 h-3.5 text-emerald-600 dark:text-emerald-400"></i>
+                Worldwide • US / UK / EU / UAE / India
+              </span>
+            </div>
+
+            <h1 class="text-3xl sm:text-5xl font-extrabold tracking-tight leading-[1.12]">
+              Hi, I'm <span class="text-emerald-600 dark:text-emerald-400">Devansh Harivanshi</span>.<br />
+              <span id="hero-headline" class="text-slate-800 dark:text-zinc-200">I build custom, production-ready
+                websites at 10x speed.</span>
+            </h1>
+
+            <p id="hero-subtext"
+              class="text-base sm:text-lg text-slate-600 dark:text-zinc-400 leading-relaxed max-w-2xl">
+              From client platforms like <strong class="text-slate-900 dark:text-zinc-200">GoToGo Travel
+                Solutions</strong> and <strong class="text-slate-900 dark:text-zinc-200">Infyplus Consulting</strong> to
+              full-stack Supabase systems like <strong class="text-slate-900 dark:text-zinc-200">Indocs
+                Finance</strong>—I combine 4 years of real-world engineering judgment with AI workflows to ship tailored
+              drafts in as little as 2 days.
+            </p>
+
+            <div class="flex flex-wrap items-center gap-3 pt-1">
+              <a href="https://wa.me/919910892766" target="_blank" rel="noopener noreferrer"
+                class="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white font-semibold text-sm shadow-lg shadow-emerald-600/20 transition-all">
+                <i data-lucide="message-circle" class="w-4 h-4"></i>
+                <span>WhatsApp: +91 99108 92766</span>
+              </a>
+              <a href="mailto:devanshbusinesswork@gmail.com"
+                class="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-white dark:bg-zinc-900 border border-slate-300 dark:border-zinc-700 hover:border-emerald-500/60 text-slate-900 dark:text-zinc-100 font-semibold text-sm transition-all">
+                <i data-lucide="mail" class="w-4 h-4 text-emerald-600 dark:text-emerald-400"></i>
+                <span>Email Me</span>
+              </a>
+              <a href="#projects"
+                class="inline-flex items-center gap-1.5 px-4 py-3 text-sm font-semibold text-slate-700 dark:text-zinc-300 hover:text-emerald-600 dark:hover:text-emerald-400 transition-colors">
+                <span>View Projects</span>
+                <i data-lucide="arrow-down" class="w-4 h-4"></i>
+              </a>
+            </div>
+          </div>
+
+          <!-- Right Snapshot Card -->
+          <div class="lg:col-span-5">
+            <div
+              class="rounded-2xl bg-white dark:bg-zinc-900/90 border border-slate-200 dark:border-zinc-800 p-6 shadow-xl space-y-5">
+              <div class="flex items-center justify-between border-b border-slate-100 dark:border-zinc-800 pb-4">
+                <div>
+                  <p class="text-xs font-mono uppercase tracking-wider text-emerald-600 dark:text-emerald-400"
+                    id="card-badge-label">Client Delivery Snapshot</p>
+                  <h2 class="text-lg font-bold mt-0.5" id="card-title">Why Teams &amp; Clients Hire Me</h2>
+                </div>
+                <div
+                  class="w-10 h-10 rounded-xl bg-emerald-500/10 border border-emerald-500/25 flex items-center justify-center text-emerald-600 dark:text-emerald-400">
+                  <i data-lucide="terminal" class="w-5 h-5"></i>
+                </div>
+              </div>
+
+              <div class="grid grid-cols-2 gap-3">
+                <div
+                  class="rounded-xl bg-slate-50 dark:bg-zinc-950 border border-slate-200/80 dark:border-zinc-800 p-3.5">
+                  <div class="text-2xl font-extrabold text-emerald-600 dark:text-emerald-400">4 Yrs</div>
+                  <div class="text-xs text-slate-600 dark:text-zinc-400 mt-0.5">Learning &amp; Building Web Apps</div>
+                </div>
+                <div
+                  class="rounded-xl bg-slate-50 dark:bg-zinc-950 border border-slate-200/80 dark:border-zinc-800 p-3.5">
+                  <div class="text-2xl font-extrabold text-cyan-600 dark:text-cyan-400">2 Days</div>
+                  <div class="text-xs text-slate-600 dark:text-zinc-400 mt-0.5">Rapid Draft Turnaround (e.g. Recrutify)
+                  </div>
+                </div>
+                <div
+                  class="rounded-xl bg-slate-50 dark:bg-zinc-950 border border-slate-200/80 dark:border-zinc-800 p-3.5">
+                  <div class="text-2xl font-extrabold text-slate-900 dark:text-white">1 Yr</div>
+                  <div class="text-xs text-slate-600 dark:text-zinc-400 mt-0.5">With Infyplus Consulting</div>
+                </div>
+                <div
+                  class="rounded-xl bg-slate-50 dark:bg-zinc-950 border border-slate-200/80 dark:border-zinc-800 p-3.5">
+                  <div class="text-2xl font-extrabold text-slate-900 dark:text-white">5+</div>
+                  <div class="text-xs text-slate-600 dark:text-zinc-400 mt-0.5">Client &amp; Startup Systems</div>
+                </div>
+              </div>
+
+              <div id="card-focus-note"
+                class="rounded-xl bg-emerald-500/10 border border-emerald-500/20 p-3.5 text-xs sm:text-sm text-slate-700 dark:text-zinc-300 leading-relaxed">
+                <strong class="text-emerald-700 dark:text-emerald-400">Zero-Burn Client First:</strong> Before writing
+                code, I optimize for free-tier &amp; zero-cost stacks (Vercel, Supabase, free AI APIs) so you spend
+                $0/mo (₹0) on infra until your site generates revenue.
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Global Client Trust Strip -->
+        <div
+          class="mt-12 pt-8 border-t border-slate-200/80 dark:border-zinc-800/80 grid grid-cols-2 lg:grid-cols-4 gap-4">
+          <div
+            class="flex items-center gap-3 rounded-xl bg-white/70 dark:bg-zinc-900/60 border border-slate-200/80 dark:border-zinc-800 px-4 py-3">
+            <i data-lucide="git-branch" class="w-5 h-5 text-emerald-600 dark:text-emerald-400 shrink-0"></i>
+            <div>
+              <div class="text-xs sm:text-sm font-bold">100% Code Ownership</div>
+              <div class="text-[11px] text-slate-500 dark:text-zinc-400">Full GitHub repo &amp; zero lock-in</div>
+            </div>
+          </div>
+          <div
+            class="flex items-center gap-3 rounded-xl bg-white/70 dark:bg-zinc-900/60 border border-slate-200/80 dark:border-zinc-800 px-4 py-3">
+            <i data-lucide="zap" class="w-5 h-5 text-cyan-600 dark:text-cyan-400 shrink-0"></i>
+            <div>
+              <div class="text-xs sm:text-sm font-bold">48-Hr Working Draft</div>
+              <div class="text-[11px] text-slate-500 dark:text-zinc-400">See a live preview fast</div>
+            </div>
+          </div>
+          <div
+            class="flex items-center gap-3 rounded-xl bg-white/70 dark:bg-zinc-900/60 border border-slate-200/80 dark:border-zinc-800 px-4 py-3">
+            <i data-lucide="piggy-bank" class="w-5 h-5 text-amber-600 dark:text-amber-400 shrink-0"></i>
+            <div>
+              <div class="text-xs sm:text-sm font-bold">$0/mo Starter Infra</div>
+              <div class="text-[11px] text-slate-500 dark:text-zinc-400">Free-tier cloud before revenue</div>
+            </div>
+          </div>
+          <div
+            class="flex items-center gap-3 rounded-xl bg-white/70 dark:bg-zinc-900/60 border border-slate-200/80 dark:border-zinc-800 px-4 py-3">
+            <i data-lucide="external-link" class="w-5 h-5 text-violet-600 dark:text-violet-400 shrink-0"></i>
+            <div>
+              <div class="text-xs sm:text-sm font-bold">4 Live Production Apps</div>
+              <div class="text-[11px] text-slate-500 dark:text-zinc-400">Click &amp; verify every build</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Before vs After Transformation Section -->
+    <section id="transformation"
+      class="max-w-6xl mx-auto px-4 sm:px-6 py-16 border-b border-slate-200/80 dark:border-zinc-800/80">
+      <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-5 mb-8">
+        <div class="max-w-2xl">
+          <p class="text-xs font-mono uppercase tracking-widest text-emerald-600 dark:text-emerald-400 mb-2">Proven
+            Business Impact</p>
+          <h2 class="text-2xl sm:text-3xl font-bold tracking-tight">The Before &amp; After Effect</h2>
+          <p class="text-sm sm:text-base text-slate-600 dark:text-zinc-400 mt-1.5 leading-relaxed">
+            International founders don't just buy code—they buy clarity, speed, and lower operating burn. Switch between
+            real shipped systems below to see what changed.
+          </p>
+        </div>
+
+        <!-- Case Study Switcher -->
+        <div id="ba-tabs"
+          class="inline-flex flex-wrap items-center gap-1.5 p-1 rounded-xl bg-slate-200/70 dark:bg-zinc-900 border border-slate-300/60 dark:border-zinc-800 self-start lg:self-auto"
+          role="tablist">
+          <!-- Populated by JS -->
+        </div>
+      </div>
+
+      <!-- Before / After Comparison Shell -->
+      <div id="ba-card"
+        class="rounded-3xl bg-white dark:bg-zinc-900 border border-slate-200 dark:border-zinc-800 p-5 sm:p-8 shadow-xl space-y-6">
+        <!-- Populated by JS -->
+      </div>
+    </section>
+
+    <!-- AI + 4 Years Expertise Section -->
+    <section id="edge"
+      class="max-w-6xl mx-auto px-4 sm:px-6 py-16 border-b border-slate-200/80 dark:border-zinc-800/80">
+      <div class="max-w-3xl mb-10">
+        <p class="text-xs font-mono uppercase tracking-widest text-emerald-600 dark:text-emerald-400 mb-2">Engineering
+          Philosophy</p>
+        <h2 class="text-2xl sm:text-3xl font-bold tracking-tight">AI Builds the Code. My 4 Years of Expertise Directs
+          Every Decision.</h2>
+        <p class="mt-3 text-slate-600 dark:text-zinc-400 leading-relaxed">
+          I am completely transparent about how I work: I use AI as a high-speed engineering engine to build websites
+          fast—like delivering a full functional draft of <strong class="text-slate-900 dark:text-zinc-200">Recrutify in
+            just 2 days</strong>. What makes the output production-grade is knowing <em>what</em> to ask for, how to
+          structure authentication and databases, and how to keep the codebase ready for future features.
+        </p>
+      </div>
+
+      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
+        <div
+          class="rounded-2xl bg-white dark:bg-zinc-900 border border-slate-200 dark:border-zinc-800 p-5 hover:border-emerald-500/40 transition-colors">
+          <div
+            class="w-10 h-10 rounded-xl bg-emerald-500/10 text-emerald-600 dark:text-emerald-400 flex items-center justify-center mb-4">
+            <i data-lucide="layout-grid" class="w-5 h-5"></i>
+          </div>
+          <h3 class="font-bold text-base mb-1.5">Product &amp; UX Structure</h3>
+          <p class="text-sm text-slate-600 dark:text-zinc-400 leading-relaxed">
+            Knowing exactly what sections, user flows, booking validations, and mobile navigation patterns a real
+            business needs.
+          </p>
+        </div>
+
+        <div
+          class="rounded-2xl bg-white dark:bg-zinc-900 border border-slate-200 dark:border-zinc-800 p-5 hover:border-emerald-500/40 transition-colors">
+          <div
+            class="w-10 h-10 rounded-xl bg-cyan-500/10 text-cyan-600 dark:text-cyan-400 flex items-center justify-center mb-4">
+            <i data-lucide="shield-check" class="w-5 h-5"></i>
+          </div>
+          <h3 class="font-bold text-base mb-1.5">Authentication &amp; Security</h3>
+          <p class="text-sm text-slate-600 dark:text-zinc-400 leading-relaxed">
+            Designing login gates, role-based access, environment secret hygiene, and protected API routes (Next.js +
+            Supabase).
+          </p>
+        </div>
+
+        <div
+          class="rounded-2xl bg-white dark:bg-zinc-900 border border-slate-200 dark:border-zinc-800 p-5 hover:border-emerald-500/40 transition-colors">
+          <div
+            class="w-10 h-10 rounded-xl bg-violet-500/10 text-violet-600 dark:text-violet-400 flex items-center justify-center mb-4">
+            <i data-lucide="database" class="w-5 h-5"></i>
+          </div>
+          <h3 class="font-bold text-base mb-1.5">Supabase &amp; Data Modeling</h3>
+          <p class="text-sm text-slate-600 dark:text-zinc-400 leading-relaxed">
+            Structuring real relational tables for self-financing ledgers, receipts, vendor payables, and multi-member
+            cash custody.
+          </p>
+        </div>
+
+        <div
+          class="rounded-2xl bg-white dark:bg-zinc-900 border border-slate-200 dark:border-zinc-800 p-5 hover:border-emerald-500/40 transition-colors">
+          <div
+            class="w-10 h-10 rounded-xl bg-amber-500/10 text-amber-600 dark:text-amber-400 flex items-center justify-center mb-4">
+            <i data-lucide="sparkles" class="w-5 h-5"></i>
+          </div>
+          <h3 class="font-bold text-base mb-1.5">Zero-Cost Infra &amp; Scaling</h3>
+          <p class="text-sm text-slate-600 dark:text-zinc-400 leading-relaxed">
+            I prioritize saving client money first (free-tier DBs, Vercel, Grok API) so nothing leaves your pocket until
+            the product earns—while keeping v2–v5 modular.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Categorized Projects Section -->
+    <section id="projects"
+      class="max-w-6xl mx-auto px-4 sm:px-6 py-16 border-b border-slate-200/80 dark:border-zinc-800/80">
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-8">
+        <div>
+          <p class="text-xs font-mono uppercase tracking-widest text-emerald-600 dark:text-emerald-400 mb-2">Selected
+            Work</p>
+          <h2 class="text-2xl sm:text-3xl font-bold tracking-tight">Categorized Projects</h2>
+          <p class="text-sm text-slate-600 dark:text-zinc-400 mt-1">Click any project card to inspect full architecture,
+            features, and deliverables.</p>
+        </div>
+
+        <!-- Category Filter Tabs -->
+        <div
+          class="inline-flex flex-wrap items-center gap-1.5 p-1 rounded-xl bg-slate-200/70 dark:bg-zinc-900 border border-slate-300/60 dark:border-zinc-800 self-start sm:self-auto"
+          role="tablist">
+          <button type="button" data-filter="all"
+            class="filter-btn px-3.5 py-1.5 rounded-lg text-xs sm:text-sm font-semibold transition-all bg-white dark:bg-emerald-500 text-slate-900 dark:text-zinc-950 shadow-sm">
+            All (5)
+          </button>
+          <button type="button" data-filter="client"
+            class="filter-btn px-3.5 py-1.5 rounded-lg text-xs sm:text-sm font-semibold transition-all text-slate-600 dark:text-zinc-400 hover:text-slate-900 dark:hover:text-white">
+            Client Projects (3)
+          </button>
+          <button type="button" data-filter="personal"
+            class="filter-btn px-3.5 py-1.5 rounded-lg text-xs sm:text-sm font-semibold transition-all text-slate-600 dark:text-zinc-400 hover:text-slate-900 dark:hover:text-white">
+            Personal &amp; Startup (2)
+          </button>
+        </div>
+      </div>
+
+      <div id="projects-grid" class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <!-- Populated by JS -->
+      </div>
+    </section>
+
+    <!-- Experience & Tech Stack -->
+    <section id="experience"
+      class="max-w-6xl mx-auto px-4 sm:px-6 py-16 border-b border-slate-200/80 dark:border-zinc-800/80">
+      <div class="grid lg:grid-cols-12 gap-10">
+        <div class="lg:col-span-6 space-y-6">
+          <div>
+            <p class="text-xs font-mono uppercase tracking-widest text-emerald-600 dark:text-emerald-400 mb-2">Track
+              Record</p>
+            <h2 class="text-2xl sm:text-3xl font-bold tracking-tight">Experience &amp; Background</h2>
+          </div>
+
+          <div class="space-y-4">
+            <div class="rounded-2xl bg-white dark:bg-zinc-900 border border-slate-200 dark:border-zinc-800 p-5">
+              <div class="flex items-center justify-between gap-2 mb-1">
+                <h3 class="font-bold text-base">Web Developer — Infyplus Consulting</h3>
+                <span
+                  class="text-xs font-mono px-2.5 py-0.5 rounded-full bg-emerald-500/10 text-emerald-600 dark:text-emerald-400 border border-emerald-500/20">1
+                  Year</span>
+              </div>
+              <p class="text-xs text-slate-500 dark:text-zinc-400 mb-2">infyplus.com • Client Delivery &amp; Business
+                Websites</p>
+              <p class="text-sm text-slate-600 dark:text-zinc-400 leading-relaxed">
+                Collaborated for 1 year on client-facing web platforms including <strong
+                  class="text-slate-900 dark:text-zinc-200">GoToGo Travel Solutions</strong> and consulting web
+                properties—translating business requirements into responsive, conversion-ready websites.
+              </p>
+            </div>
+
+            <div class="rounded-2xl bg-white dark:bg-zinc-900 border border-slate-200 dark:border-zinc-800 p-5">
+              <div class="flex items-center justify-between gap-2 mb-1">
+                <h3 class="font-bold text-base">Independent Builder &amp; Startup Systems</h3>
+                <span
+                  class="text-xs font-mono px-2.5 py-0.5 rounded-full bg-cyan-500/10 text-cyan-600 dark:text-cyan-400 border border-cyan-500/20">4
+                  Years Total</span>
+              </div>
+              <p class="text-xs text-slate-500 dark:text-zinc-400 mb-2">Indocs Media Finance • Pascel Workspace •
+                Custom Client MVPs</p>
+              <p class="text-sm text-slate-600 dark:text-zinc-400 leading-relaxed">
+                4 years of continuous learning and hands-on building—shipping full-stack internal tools with Supabase
+                databases, SMTP automation, PDF workflows, and rapid client prototypes.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="lg:col-span-6 space-y-6">
+          <div>
+            <p class="text-xs font-mono uppercase tracking-widest text-emerald-600 dark:text-emerald-400 mb-2">
+              Capabilities</p>
+            <h2 class="text-2xl sm:text-3xl font-bold tracking-tight">Core Stack &amp; Tooling</h2>
+          </div>
+
+          <div class="rounded-2xl bg-white dark:bg-zinc-900 border border-slate-200 dark:border-zinc-800 p-6 space-y-5">
+            <div>
+              <h4 class="text-xs font-mono uppercase tracking-wider text-slate-500 dark:text-zinc-400 mb-2.5">Frontend
+                &amp; UI Architecture</h4>
+              <div class="flex flex-wrap gap-2">
+                <span
+                  class="px-3 py-1.5 rounded-lg text-xs font-medium bg-slate-100 dark:bg-zinc-800 text-slate-800 dark:text-zinc-200">Next.js</span>
+                <span
+                  class="px-3 py-1.5 rounded-lg text-xs font-medium bg-slate-100 dark:bg-zinc-800 text-slate-800 dark:text-zinc-200">TypeScript</span>
+                <span
+                  class="px-3 py-1.5 rounded-lg text-xs font-medium bg-slate-100 dark:bg-zinc-800 text-slate-800 dark:text-zinc-200">Tailwind
+                  CSS</span>
+                <span
+                  class="px-3 py-1.5 rounded-lg text-xs font-medium bg-slate-100 dark:bg-zinc-800 text-slate-800 dark:text-zinc-200">HTML5
+                  / CSS3 / JS</span>
+                <span
+                  class="px-3 py-1.5 rounded-lg text-xs font-medium bg-slate-100 dark:bg-zinc-800 text-slate-800 dark:text-zinc-200">Mobile-First
+                  UI</span>
+              </div>
+            </div>
+
+            <div>
+              <h4 class="text-xs font-mono uppercase tracking-wider text-slate-500 dark:text-zinc-400 mb-2.5">Backend,
+                Auth &amp; Database</h4>
+              <div class="flex flex-wrap gap-2">
+                <span
+                  class="px-3 py-1.5 rounded-lg text-xs font-medium bg-emerald-500/10 text-emerald-700 dark:text-emerald-300 border border-emerald-500/20">Supabase
+                  (PostgreSQL)</span>
+                <span
+                  class="px-3 py-1.5 rounded-lg text-xs font-medium bg-slate-100 dark:bg-zinc-800 text-slate-800 dark:text-zinc-200">Role-Based
+                  Auth</span>
+                <span
+                  class="px-3 py-1.5 rounded-lg text-xs font-medium bg-slate-100 dark:bg-zinc-800 text-slate-800 dark:text-zinc-200">Next.js
+                  API Routes</span>
+                <span
+                  class="px-3 py-1.5 rounded-lg text-xs font-medium bg-slate-100 dark:bg-zinc-800 text-slate-800 dark:text-zinc-200">Gmail
+                  SMTP &amp; PDF Gen</span>
+              </div>
+            </div>
+
+            <div>
+              <h4 class="text-xs font-mono uppercase tracking-wider text-slate-500 dark:text-zinc-400 mb-2.5">Deployment
+                &amp; AI Workflow</h4>
+              <div class="flex flex-wrap gap-2">
+                <span
+                  class="px-3 py-1.5 rounded-lg text-xs font-medium bg-slate-100 dark:bg-zinc-800 text-slate-800 dark:text-zinc-200">Vercel</span>
+                <span
+                  class="px-3 py-1.5 rounded-lg text-xs font-medium bg-slate-100 dark:bg-zinc-800 text-slate-800 dark:text-zinc-200">Git
+                  &amp; GitHub</span>
+                <span
+                  class="px-3 py-1.5 rounded-lg text-xs font-medium bg-cyan-500/10 text-cyan-700 dark:text-cyan-300 border border-cyan-500/20">AI-Orchestrated
+                  Rapid Prototyping</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Transparent Global Engagement Process -->
+    <section id="process"
+      class="max-w-6xl mx-auto px-4 sm:px-6 py-16 border-b border-slate-200/80 dark:border-zinc-800/80">
+      <div class="max-w-3xl mb-10">
+        <p class="text-xs font-mono uppercase tracking-widest text-emerald-600 dark:text-emerald-400 mb-2">Low-Risk
+          Delivery</p>
+        <h2 class="text-2xl sm:text-3xl font-bold tracking-tight">How We Work Together (From Idea to Live Launch)</h2>
+        <p class="mt-2 text-sm sm:text-base text-slate-600 dark:text-zinc-400 leading-relaxed">
+          Clear milestones, direct developer communication, and async updates built for clients across US, UK, EU, UAE,
+          Australia, and India timezones.
+        </p>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-6">
+        <div class="rounded-2xl bg-white dark:bg-zinc-900 border border-slate-200 dark:border-zinc-800 p-6 relative">
+          <div
+            class="inline-flex items-center gap-2 text-xs font-mono font-semibold px-2.5 py-1 rounded-full bg-slate-100 dark:bg-zinc-800 text-slate-700 dark:text-zinc-300 mb-4">
+            Step 01 • Day 0
+          </div>
+          <h3 class="text-lg font-bold mb-2">Free Scope &amp; Cost-Cut Audit</h3>
+          <p class="text-sm text-slate-600 dark:text-zinc-400 leading-relaxed">
+            Share your requirements on WhatsApp or email. Before writing a line of code, I map out the exact pages, auth
+            flows, database tables, and free-tier stack to save you unnecessary monthly hosting bills.
+          </p>
+        </div>
+
+        <div
+          class="rounded-2xl bg-white dark:bg-zinc-900 border border-emerald-500/40 dark:border-emerald-500/30 p-6 relative shadow-lg shadow-emerald-500/5">
+          <div
+            class="inline-flex items-center gap-2 text-xs font-mono font-semibold px-2.5 py-1 rounded-full bg-emerald-500/10 text-emerald-700 dark:text-emerald-400 border border-emerald-500/20 mb-4">
+            Step 02 • Within 48 Hrs
+          </div>
+          <h3 class="text-lg font-bold mb-2">Interactive Working Draft</h3>
+          <p class="text-sm text-slate-600 dark:text-zinc-400 leading-relaxed">
+            Instead of waiting weeks for static mockups, you get a real clickable Vercel preview link in around 2 days
+            (like Recrutify) to verify UX, mobile responsiveness, and user flows early.
+          </p>
+        </div>
+
+        <div class="rounded-2xl bg-white dark:bg-zinc-900 border border-slate-200 dark:border-zinc-800 p-6 relative">
+          <div
+            class="inline-flex items-center gap-2 text-xs font-mono font-semibold px-2.5 py-1 rounded-full bg-cyan-500/10 text-cyan-700 dark:text-cyan-400 border border-cyan-500/20 mb-4">
+            Step 03 • Launch &amp; Handoff
+          </div>
+          <h3 class="text-lg font-bold mb-2">Deploy &amp; 100% Repo Ownership</h3>
+          <p class="text-sm text-slate-600 dark:text-zinc-400 leading-relaxed">
+            We finalize database, email/SMTP, SEO, and custom domain deployment under your own accounts (Vercel /
+            Firebase / Render / Supabase) so you own 100% of the code and data.
+          </p>
+        </div>
+      </div>
+
+      <div class="mt-6 grid sm:grid-cols-2 lg:grid-cols-4 gap-4 text-xs sm:text-sm">
+        <div
+          class="rounded-xl bg-slate-100/80 dark:bg-zinc-900/70 border border-slate-200 dark:border-zinc-800 px-4 py-3 flex items-center gap-2.5">
+          <i data-lucide="user-check" class="w-4 h-4 text-emerald-600 dark:text-emerald-400 shrink-0"></i>
+          <span>Direct developer access (no middlemen)</span>
+        </div>
+        <div
+          class="rounded-xl bg-slate-100/80 dark:bg-zinc-900/70 border border-slate-200 dark:border-zinc-800 px-4 py-3 flex items-center gap-2.5">
+          <i data-lucide="clock" class="w-4 h-4 text-cyan-600 dark:text-cyan-400 shrink-0"></i>
+          <span>Async updates for US, UK, EU &amp; UAE</span>
+        </div>
+        <div
+          class="rounded-xl bg-slate-100/80 dark:bg-zinc-900/70 border border-slate-200 dark:border-zinc-800 px-4 py-3 flex items-center gap-2.5">
+          <i data-lucide="layers" class="w-4 h-4 text-violet-600 dark:text-violet-400 shrink-0"></i>
+          <span>Milestone-based, transparent pricing</span>
+        </div>
+        <div
+          class="rounded-xl bg-slate-100/80 dark:bg-zinc-900/70 border border-slate-200 dark:border-zinc-800 px-4 py-3 flex items-center gap-2.5">
+          <i data-lucide="shield" class="w-4 h-4 text-amber-600 dark:text-amber-400 shrink-0"></i>
+          <span>Deployed inside your own cloud accounts</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="max-w-6xl mx-auto px-4 sm:px-6 py-16">
+      <div
+        class="rounded-3xl bg-white dark:bg-zinc-900 border border-slate-200 dark:border-zinc-800 p-6 sm:p-10 shadow-xl">
+        <div class="grid lg:grid-cols-12 gap-8 items-start">
+          <div class="lg:col-span-5 space-y-5">
+            <p class="text-xs font-mono uppercase tracking-widest text-emerald-600 dark:text-emerald-400">Let's Connect
+            </p>
+            <h2 class="text-2xl sm:text-3xl font-bold tracking-tight">Ready to Build Your Next Website or MVP?</h2>
+            <p class="text-sm sm:text-base text-slate-600 dark:text-zinc-400 leading-relaxed">
+              Working with founders and businesses worldwide (US, UK, EU, UAE, Australia &amp; India). Message me on
+              WhatsApp or email for a free scope &amp; zero-burn stack outline.
+            </p>
+
+            <div class="space-y-3 pt-2">
+              <div
+                class="flex items-center justify-between gap-2 p-3.5 rounded-xl bg-slate-50 dark:bg-zinc-950 border border-slate-200 dark:border-zinc-800">
+                <div class="flex items-center gap-3 min-w-0">
+                  <i data-lucide="mail" class="w-4 h-4 text-emerald-600 dark:text-emerald-400 shrink-0"></i>
+                  <span class="text-xs sm:text-sm font-mono truncate">devanshbusinesswork@gmail.com</span>
+                </div>
+                <button id="copy-email-btn" type="button"
+                  class="px-2.5 py-1 rounded-lg bg-slate-200 dark:bg-zinc-800 hover:bg-emerald-500 hover:text-white text-xs font-semibold transition-colors shrink-0">
+                  Copy
+                </button>
+              </div>
+
+              <div
+                class="flex items-center justify-between gap-2 p-3.5 rounded-xl bg-slate-50 dark:bg-zinc-950 border border-slate-200 dark:border-zinc-800">
+                <div class="flex items-center gap-3">
+                  <i data-lucide="phone" class="w-4 h-4 text-emerald-600 dark:text-emerald-400 shrink-0"></i>
+                  <span class="text-xs sm:text-sm font-mono">+91 99108 92766</span>
+                </div>
+                <a href="https://wa.me/919910892766" target="_blank" rel="noopener noreferrer"
+                  class="px-2.5 py-1 rounded-lg bg-emerald-600 hover:bg-emerald-500 text-white text-xs font-semibold transition-colors shrink-0">
+                  WhatsApp
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Quick Inquiry Builder -->
+          <div
+            class="lg:col-span-7 rounded-2xl bg-slate-50 dark:bg-zinc-950 border border-slate-200 dark:border-zinc-800 p-5 sm:p-6">
+            <h3 class="font-bold text-base mb-4">Quick Message Builder</h3>
+            <form id="inquiry-form" class="space-y-4">
+              <div class="grid sm:grid-cols-2 gap-4">
+                <div>
+                  <label for="inq-name" class="block text-xs font-medium text-slate-600 dark:text-zinc-400 mb-1">Your
+                    Name</label>
+                  <input id="inq-name" type="text" required placeholder="e.g. Alex / Sarah / Business Name"
+                    class="w-full px-3.5 py-2.5 rounded-xl bg-white dark:bg-zinc-900 border border-slate-300 dark:border-zinc-700 text-sm focus:outline-none focus:border-emerald-500" />
+                </div>
+                <div>
+                  <label for="inq-type"
+                    class="block text-xs font-medium text-slate-600 dark:text-zinc-400 mb-1">Purpose</label>
+                  <select id="inq-type"
+                    class="w-full px-3.5 py-2.5 rounded-xl bg-white dark:bg-zinc-900 border border-slate-300 dark:border-zinc-700 text-sm focus:outline-none focus:border-emerald-500">
+                    <option value="Custom Client Website">Custom Client Website</option>
+                    <option value="2-Day MVP / Draft">2-Day MVP / Draft</option>
+                    <option value="Full-Stack App / AI Tool">Full-Stack App / AI Tool</option>
+                    <option value="Website Redesign / Upgrade">Website Redesign / Upgrade</option>
+                  </select>
+                </div>
+              </div>
+              <div>
+                <label for="inq-msg" class="block text-xs font-medium text-slate-600 dark:text-zinc-400 mb-1">Project
+                  Requirements</label>
+                <textarea id="inq-msg" rows="3" required
+                  placeholder="Share your website idea, target audience, and key features needed..."
+                  class="w-full px-3.5 py-2.5 rounded-xl bg-white dark:bg-zinc-900 border border-slate-300 dark:border-zinc-700 text-sm focus:outline-none focus:border-emerald-500"></textarea>
+              </div>
+              <div class="flex flex-wrap gap-3">
+                <button type="submit"
+                  class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white text-sm font-semibold transition-colors">
+                  <i data-lucide="send" class="w-4 h-4"></i>
+                  <span>Send via WhatsApp</span>
+                </button>
+                <button id="send-email-btn" type="button"
+                  class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-white dark:bg-zinc-900 border border-slate-300 dark:border-zinc-700 hover:border-emerald-500 text-sm font-semibold transition-colors">
+                  <i data-lucide="mail" class="w-4 h-4"></i>
+                  <span>Open in Email</span>
+                </button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer
+    class="border-t border-slate-200 dark:border-zinc-800 py-8 text-center text-xs sm:text-sm text-slate-500 dark:text-zinc-500">
+    <div class="max-w-6xl mx-auto px-4 flex flex-col sm:flex-row items-center justify-between gap-3">
+      <span>© 2026 <a href="https://indocsmedia.vercel.app" class="text-emerald-600 hover:text-emerald-500 dark:text-emerald-400 dark:hover:text-emerald-300 underline">Indocs media @ Devansh Harivanshi</a> • Web Developer  (Serving Worldwide from New Delhi, India)</span>
+      <span>devanshbusinesswork@gmail.com • +91 99108 92766</span>
+    </div>
+  </footer>
+
+  <!-- Project Case Study Modal -->
+  <div id="project-modal"
+    class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-black/70 backdrop-blur-sm">
+    <div
+      class="relative w-full max-w-2xl rounded-2xl bg-white dark:bg-zinc-900 border border-slate-200 dark:border-zinc-800 shadow-2xl overflow-hidden animate-fade-up max-h-[90vh] flex flex-col">
+      <div class="flex items-start justify-between gap-4 p-5 sm:p-6 border-b border-slate-200 dark:border-zinc-800">
+        <div>
+          <span id="modal-category"
+            class="inline-block text-xs font-mono uppercase tracking-wider px-2.5 py-0.5 rounded-full bg-emerald-500/10 text-emerald-600 dark:text-emerald-400 border border-emerald-500/20 mb-2"></span>
+          <h3 id="modal-title" class="text-xl sm:text-2xl font-bold"></h3>
+          <p id="modal-subtitle" class="text-sm text-slate-500 dark:text-zinc-400 mt-0.5"></p>
+        </div>
+        <button id="modal-close-btn" type="button" aria-label="Close modal"
+          class="p-2 rounded-lg text-slate-500 hover:bg-slate-100 dark:hover:bg-zinc-800">
+          <i data-lucide="x" class="w-5 h-5"></i>
+        </button>
+      </div>
+      <div class="p-5 sm:p-6 overflow-y-auto space-y-5 text-sm">
+        <p id="modal-desc" class="text-slate-700 dark:text-zinc-300 leading-relaxed"></p>
+        <div>
+          <h4 class="font-bold text-xs font-mono uppercase tracking-wider text-slate-500 dark:text-zinc-400 mb-2">Key
+            Features &amp; Work Delivered</h4>
+          <ul id="modal-features" class="space-y-2 text-slate-700 dark:text-zinc-300"></ul>
+        </div>
+        <div>
+          <h4 class="font-bold text-xs font-mono uppercase tracking-wider text-slate-500 dark:text-zinc-400 mb-2">Tech
+            &amp; Architecture</h4>
+          <div id="modal-stack" class="flex flex-wrap gap-2"></div>
+        </div>
+      </div>
+      <div id="modal-footer"
+        class="p-4 sm:p-5 border-t border-slate-200 dark:border-zinc-800 bg-slate-50 dark:bg-zinc-950 flex items-center justify-between gap-3">
+        <span id="modal-turnaround" class="text-xs font-mono text-slate-500 dark:text-zinc-400"></span>
+        <a id="modal-live-link" href="#" target="_blank" rel="noopener noreferrer"
+          class="hidden inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white text-xs sm:text-sm font-semibold transition-colors">
+          <span>Visit Live Site</span>
+          <i data-lucide="external-link" class="w-3.5 h-3.5"></i>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const PROJECTS = [
+      {
+        id: 'gotogo',
+        category: 'client',
+        categoryLabel: 'Client Project • Travel & Mobility',
+        title: 'GoToGo Travel Solutions',
+        subtitle: 'gotogotravelsolutions.com / gotogo.in',
+        shortDesc: 'Luxury car rental, corporate fleet, and IGI Airport Shuttle booking platform built in collaboration with Infyplus Consulting.',
+        fullDesc: 'Developed a complete customer-facing mobility and airport transfer platform for GoToGo Travel Solutions LLP. Engineered structured booking flows, vehicle capacity validations, and multi-service landing pages designed for high conversion.',
+        features: [
+          'Interactive Airport Shuttle & Fleet booking form (Shuttle, Sedan up to 3, SUV up to 5) with passenger limit validation',
+          'Route & terminal selection (Gurgaon → IGI Airport T1, T2, T3) and boarding time slots',
+          'Dedicated service pages: Corporate & Hotel Shuttles, Local/Outstation Rentals, Agra Same-Day Tours',
+          'Structured policy pages (Refund & Cancellation, Safety Protocols, Terms) and direct Call/WhatsApp support',
+          'Backend & MongoDB Atlas migration to client-owned accounts on Render (Singapore), Brevo email/auth, and Google Sheets automation'
+        ],
+        stack: ['Responsive Web UI', 'Booking Logic', 'MongoDB Atlas & Render', 'Brevo Auth & Email'],
+        turnaround: 'Client Production Site',
+        liveUrl: 'https://www.gotogo.in/',
+        accent: 'emerald'
+      },
+      {
+        id: 'infyplus',
+        category: 'client',
+        categoryLabel: 'Client Project • Consulting Agency',
+        title: 'Infyplus Consulting',
+        subtitle: 'infyplus.com • 1 Year Collaboration',
+        shortDesc: 'Corporate web presence for a strategic marketing and business consulting firm serving startups and SMEs.',
+        fullDesc: 'Worked closely with Infyplus Consulting for 1 year, building and maintaining client-facing web properties and helping position their brand-building and SME growth consulting services online.',
+        features: [
+          'Clean, conversion-focused consulting layout tailored for startup founders and SME owners',
+          'Service showcase for strategic marketing, brand building, and business growth advisory',
+          'Responsive desktop and mobile layout with fast lead-capture pathways'
+        ],
+        stack: ['Frontend Architecture', 'Responsive Design', 'Client Collaboration', 'SEO Structure'],
+        turnaround: '1 Year Collaboration',
+        liveUrl: 'https://infyplus.com',
+        accent: 'cyan'
+      },
+      {
+        id: 'recrutify',
+        category: 'client',
+        categoryLabel: 'Client Project • Full-Stack Hiring Portal',
+        title: 'Recrutify',
+        subtitle: 'recrutify-two.vercel.app • Next.js 15 & Supabase',
+        shortDesc: 'Full-stack recruitment portal featuring candidate profiles, verification queue, job applications, community posts, and admin appeals chat.',
+        fullDesc: 'Prototyped as a working draft in just 2 days and built out into a full-stack Next.js (15.5) + Supabase recruitment platform—demonstrating rapid requirement-to-production execution with real auth, queues, and admin workflows.',
+        features: [
+          'Candidate profiles, job applications, and community posts backed by Supabase',
+          'Admin verification queue with live rejection appeals chat workflow',
+          'First functional draft delivered in 48 hours via AI-accelerated architecture'
+        ],
+        stack: ['Next.js 15', 'Supabase (PostgreSQL)', 'Admin Appeals Chat', 'Vercel'],
+        turnaround: '48-Hr Draft • Live on Vercel',
+        liveUrl: 'https://recrutify-two.vercel.app',
+        accent: 'violet'
+      },
+      {
+        id: 'indocs Media finance',
+        category: 'personal',
+        categoryLabel: 'Personal / Startup • Full-Stack SaaS',
+        title: 'Indocs Media Finance (Media Portal)',
+        subtitle: 'Next.js • Supabase • Vercel • Gmail SMTP',
+        shortDesc: 'Full-stack internal finance, khata, and 3-stage client PDF receipt portal built with Supabase for Indocs Media.',
+        fullDesc: 'Built to manage self-financing data, client billing, and team cash custody for Indocs Media. Powered by a Next.js + TypeScript frontend, Supabase PostgreSQL database, Gmail SMTP automated PDF emailing, and a mobile-first v5 interface.',
+        features: [
+          '3-stage client PDF generator (Quotation, Booking Confirmation, Final Receipt) with direct Gmail SMTP emailing',
+          'Finance & Khata tracker: project-level P&L, expense logs with photo proofs, and cameraman/vendor installment payables',
+          'Team cash custody ledger tracking exact in/out balances across team members',
+          'Mobile-friendly v5 upgrade with app-style bottom navigation, stacked cards, and bottom-sheet modals'
+        ],
+        stack: ['Next.js', 'TypeScript', 'Tailwind CSS', 'Supabase (PostgreSQL)', 'Gmail SMTP', 'Vercel'],
+        turnaround: 'Production v5 Live',
+        liveUrl: 'https://indocsmediafinance.vercel.app',
+        accent: 'amber'
+      },
+      {
+        id: 'pascel',
+        category: 'personal',
+        categoryLabel: 'Personal / Startup • 100-Employee Ops & AI',
+        title: 'Pascel',
+        subtitle: 'pascel.vercel.app • Built for Indocs Media',
+        shortDesc: 'Startup workforce & operations platform handling up to 100 employees—attendance, team building, task assignment, and inbuilt Pascel AI (free Grok API).',
+        fullDesc: 'Built for Indocs Media as an all-in-one startup management system capable of handling 100 employees at zero recurring software cost. Combines attendance tracking, team creation, and task assignment with an inbuilt assistant (Pascel AI) powered by the free Grok API to help employees complete tasks faster.',
+        features: [
+          'Scalable to 100 employees: attendance tracking, team creation, and role-based task assignment',
+          'Inbuilt Pascel AI assistant powered by free Grok API to help employees complete their daily tasks',
+          'Zero-burn architecture designed to save startup/client costs before revenue generation'
+        ],
+        stack: ['Workforce & Attendance', 'Pascel AI (Free Grok API)', 'Team & Task Ops', 'Vercel'],
+        turnaround: 'Live • Zero-Cost AI Stack',
+        liveUrl: 'https://pascel.vercel.app',
+        accent: 'rose'
+      }
+    ];
+
+    let activeFilter = 'all';
+
+    function showToast(message) {
+      const toast = document.getElementById('toast');
+      const toastMsg = document.getElementById('toast-msg');
+      toastMsg.textContent = message;
+      toast.classList.remove('hidden');
+      toast.classList.add('flex');
+      clearTimeout(window.__toastTimer);
+      window.__toastTimer = setTimeout(() => {
+        toast.classList.add('hidden');
+        toast.classList.remove('flex');
+      }, 2600);
+    }
+
+    function renderProjects() {
+      const grid = document.getElementById('projects-grid');
+      const filtered = activeFilter === 'all' ? PROJECTS : PROJECTS.filter(p => p.category === activeFilter);
+
+      grid.innerHTML = filtered.map(p => {
+        const badgeColor = p.category === 'client'
+          ? 'bg-emerald-500/10 text-emerald-700 dark:text-emerald-400 border-emerald-500/20'
+          : 'bg-amber-500/10 text-amber-700 dark:text-amber-400 border-amber-500/20';
+
+        return `
+          <article class="group rounded-2xl bg-white dark:bg-zinc-900 border border-slate-200 dark:border-zinc-800 p-6 flex flex-col justify-between hover:border-emerald-500/50 hover:shadow-xl transition-all cursor-pointer project-card" data-id="${p.id}">
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-3">
+                <span class="text-[11px] font-mono px-2.5 py-0.5 rounded-full border ${badgeColor}">${p.categoryLabel}</span>
+              </div>
+              <h3 class="text-lg font-bold group-hover:text-emerald-600 dark:group-hover:text-emerald-400 transition-colors">${p.title}</h3>
+              <p class="text-xs font-mono text-slate-500 dark:text-zinc-400 mt-0.5 mb-3">${p.subtitle}</p>
+              <p class="text-sm text-slate-600 dark:text-zinc-400 leading-relaxed mb-4">${p.shortDesc}</p>
+            </div>
+            <div>
+              <div class="flex flex-wrap gap-1.5 mb-4">
+                ${p.stack.slice(0, 3).map(s => `<span class="px-2 py-0.5 rounded-md text-[11px] font-medium bg-slate-100 dark:bg-zinc-800 text-slate-700 dark:text-zinc-300">${s}</span>`).join('')}
+              </div>
+              <div class="pt-3 border-t border-slate-100 dark:border-zinc-800 flex items-center justify-between text-xs font-semibold text-emerald-600 dark:text-emerald-400">
+                <span>${p.turnaround}</span>
+                <span class="inline-flex items-center gap-1 group-hover:translate-x-0.5 transition-transform">
+                  Inspect Details <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+                </span>
+              </div>
+            </div>
+          </article>
+        `;
+      }).join('');
+
+      document.querySelectorAll('.project-card').forEach(card => {
+        card.addEventListener('click', () => openProjectModal(card.dataset.id));
+      });
+      lucide.createIcons();
+    }
+
+    function openProjectModal(id) {
+      const p = PROJECTS.find(item => item.id === id);
+      if (!p) return;
+      document.getElementById('modal-category').textContent = p.categoryLabel;
+      document.getElementById('modal-title').textContent = p.title;
+      document.getElementById('modal-subtitle').textContent = p.subtitle;
+      document.getElementById('modal-desc').textContent = p.fullDesc;
+      document.getElementById('modal-turnaround').textContent = p.turnaround;
+
+      document.getElementById('modal-features').innerHTML = p.features.map(f =>
+        `<li class="flex items-start gap-2"><i data-lucide="check" class="w-4 h-4 text-emerald-500 shrink-0 mt-0.5"></i><span>${f}</span></li>`
+      ).join('');
+
+      document.getElementById('modal-stack').innerHTML = p.stack.map(s =>
+        `<span class="px-2.5 py-1 rounded-lg text-xs font-medium bg-slate-100 dark:bg-zinc-800 text-slate-800 dark:text-zinc-200">${s}</span>`
+      ).join('');
+
+      const liveLink = document.getElementById('modal-live-link');
+      if (p.liveUrl) {
+        liveLink.href = p.liveUrl;
+        liveLink.classList.remove('hidden');
+        liveLink.classList.add('inline-flex');
+      } else {
+        liveLink.classList.add('hidden');
+        liveLink.classList.remove('inline-flex');
+      }
+
+      const modal = document.getElementById('project-modal');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+      lucide.createIcons();
+    }
+
+    function closeProjectModal() {
+      const modal = document.getElementById('project-modal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    }
+
+    // Event Listeners
+    document.querySelectorAll('.filter-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        activeFilter = btn.dataset.filter;
+        document.querySelectorAll('.filter-btn').forEach(b => {
+          b.classList.remove('bg-white', 'dark:bg-emerald-500', 'text-slate-900', 'dark:text-zinc-950', 'shadow-sm');
+          b.classList.add('text-slate-600', 'dark:text-zinc-400');
+        });
+        btn.classList.add('bg-white', 'dark:bg-emerald-500', 'text-slate-900', 'dark:text-zinc-950', 'shadow-sm');
+        btn.classList.remove('text-slate-600', 'dark:text-zinc-400');
+        renderProjects();
+      });
+    });
+
+    document.getElementById('modal-close-btn').addEventListener('click', closeProjectModal);
+    document.getElementById('project-modal').addEventListener('click', (e) => {
+      if (e.target.id === 'project-modal') closeProjectModal();
+    });
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') closeProjectModal();
+    });
+
+    // Theme toggle
+    function applyTheme(isDark) {
+      document.documentElement.classList.toggle('dark', isDark);
+      try {localStorage.setItem('devansh_theme', isDark ? 'dark' : 'light');} catch (_) { }
+      lucide.createIcons();
+    }
+    try {
+      const saved = localStorage.getItem('devansh_theme');
+      if (saved === 'light') applyTheme(false);
+    } catch (_) { }
+    document.getElementById('theme-toggle').addEventListener('click', () => {
+      applyTheme(!document.documentElement.classList.contains('dark'));
+    });
+
+    // Mobile menu
+    document.getElementById('mobile-menu-btn').addEventListener('click', () => {
+      document.getElementById('mobile-menu').classList.toggle('hidden');
+    });
+    document.querySelectorAll('.mobile-nav-link').forEach(link => {
+      link.addEventListener('click', () => {
+        document.getElementById('mobile-menu').classList.add('hidden');
+      });
+    });
+
+    // Copy email
+    document.getElementById('copy-email-btn').addEventListener('click', () => {
+      const email = 'devanshbusinesswork@gmail.com';
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(email).then(() => showToast('Email copied: ' + email)).catch(() => fallbackCopy(email));
+      } else {
+        fallbackCopy(email);
+      }
+    });
+    function fallbackCopy(text) {
+      const ta = document.createElement('textarea');
+      ta.value = text;
+      document.body.appendChild(ta);
+      ta.select();
+      try {document.execCommand('copy'); showToast('Email copied: ' + text);} catch (_) {showToast('Email: ' + text);}
+      document.body.removeChild(ta);
+    }
+
+    // Inquiry builder
+    document.getElementById('inquiry-form').addEventListener('submit', (e) => {
+      e.preventDefault();
+      const name = document.getElementById('inq-name').value.trim();
+      const type = document.getElementById('inq-type').value;
+      const msg = document.getElementById('inq-msg').value.trim();
+      const text = `Hi Devansh, I'm ${name} (${type}). ${msg}`;
+      window.open('https://wa.me/919910892766?text=' + encodeURIComponent(text), '_blank', 'noopener,noreferrer');
+      showToast('Opening WhatsApp chat...');
+    });
+
+    document.getElementById('send-email-btn').addEventListener('click', () => {
+      const name = document.getElementById('inq-name').value.trim() || 'Visitor';
+      const type = document.getElementById('inq-type').value;
+      const msg = document.getElementById('inq-msg').value.trim() || 'Hi Devansh, I would like to connect.';
+      const subject = `[Portfolio Inquiry] ${type} — ${name}`;
+      const body = `Hi Devansh,\n\nName: ${name}\nPurpose: ${type}\n\n${msg}`;
+      window.location.href = `mailto:devanshbusinesswork@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+    });
+
+
+    const TRANSFORMATIONS = [
+      {
+        id: 'gotogo',
+        tab: 'GoToGo Travel',
+        title: 'GoToGo Travel Solutions',
+        category: 'Mobility & Airport Transfers',
+        shiftBadge: 'Agency Dependency → Client-Owned Production',
+        beforeTitle: 'Before: Manual Bookings & Shared Accounts',
+        beforePoints: [
+          'Airport shuttle & fleet inquiries scattered across phone calls and manual follow-ups',
+          'No structured vehicle capacity validation (Shuttle / Sedan / SUV) during booking',
+          'Backend and MongoDB database tied to an external agency account instead of the client',
+          'Limited transparency on policies, routes, and terminal selection (T1 / T2 / T3)'
+        ],
+        afterTitle: 'After: Structured Web Platform & Full Ownership',
+        afterPoints: [
+          'Dedicated booking flows with real-time passenger limits, route & terminal selection',
+          'Migrated backend & MongoDB Atlas cleanly into client-owned accounts on Render (Singapore)',
+          'Configured Brevo transactional email/auth and Google Sheets automation via Apps Script',
+          'Clear corporate/hotel fleet pages, refund policies, and instant Call/WhatsApp conversion'
+        ],
+        liveUrl: 'https://www.gotogo.in/'
+      },
+      {
+        id: 'indocs',
+        tab: 'Indocs Media Finance',
+        title: 'Indocs Media Finance Portal',
+        category: 'Internal Finance & Client Billing',
+        shiftBadge: 'Manual Receipts & Spreadsheets → Automated Portal',
+        beforeTitle: 'Before: Scattered Ledgers & Manual PDFs',
+        beforePoints: [
+          'Hard to track which team member currently holds client cash (in/out confusion)',
+          'Manual quotation, booking confirmation, and final receipt creation for every client',
+          'Vendor & cameraman installment balances tracked mentally or in disconnected notes',
+          'No unified mobile view to upload expense photo proofs on the go'
+        ],
+        afterTitle: 'After: Full-Stack Supabase Finance & Khata App',
+        afterPoints: [
+          '3-stage branded PDF engine (Quotation, Booking Confirmation, Final Receipt) emailed via SMTP',
+          'Project-level P&L, expense photo proofs, and vendor/cameraman installment payables tracker',
+          'Real-time team cash custody ledger showing exact balance held by every member',
+          'Mobile-first v5 UI with bottom-nav bar and zero monthly SaaS licensing fees'
+        ],
+        liveUrl: 'https://indocsmediafinance.vercel.app'
+      },
+      {
+        id: 'pascel',
+        tab: 'Pascel Ops + AI',
+        title: 'Pascel (100-Employee System)',
+        category: 'Startup Operations & AI',
+        shiftBadge: 'Paid SaaS Per-Seat Fees → $0/mo AI Ops Hub',
+        beforeTitle: 'Before: Expensive Per-Seat Tools & Scattered Chat',
+        beforePoints: [
+          'Growing startups pay recurring monthly fees per employee for HR, tasks, and AI tools',
+          'Attendance logs, team creation, and task assignments split across multiple apps',
+          'Employees waste time switching tabs when stuck on daily execution tasks'
+        ],
+        afterTitle: 'After: Unified 100-Employee Platform with Pascel AI',
+        afterPoints: [
+          'Handles up to 100 employees: attendance, team creation, and task assignment in one place',
+          'Built-in Pascel AI assistant powered by free Grok API to help staff finish tasks faster',
+          'Zero-burn deployment on Vercel—built to save startup capital before scaling'
+        ],
+        liveUrl: 'https://pascel.vercel.app'
+      },
+      {
+        id: 'recrutify',
+        tab: 'Recrutify MVP',
+        title: 'Recrutify Hiring Portal',
+        category: '48-Hour Rapid MVP',
+        shiftBadge: '6-Week Agency Quote → 48-Hr Working Draft',
+        beforeTitle: 'Before: Slow Specs & Weeks Before Seeing Code',
+        beforePoints: [
+          'Founders typically wait 3–6 weeks just to see clickable hiring portal workflows',
+          'Heavy upfront engineering spend before validating verification or appeals flows',
+          'Hard to iterate quickly on candidate profiles and admin moderation tools'
+        ],
+        afterTitle: 'After: Live Full-Stack Next.js 15 + Supabase Build',
+        afterPoints: [
+          'First working draft delivered in 2 days using AI-orchestrated architecture',
+          'Live candidate profiles, verification queue, job applications, and community posts',
+          'Admin dashboard equipped with real-time rejection appeals chat'
+        ],
+        liveUrl: 'https://recrutify-two.vercel.app'
+      }
+    ];
+
+    let activeTransformationId = 'gotogo';
+
+    function renderTransformation() {
+      const tabsEl = document.getElementById('ba-tabs');
+      const cardEl = document.getElementById('ba-card');
+      if (!tabsEl || !cardEl) return;
+
+      tabsEl.innerHTML = TRANSFORMATIONS.map(item => {
+        const isActive = item.id === activeTransformationId;
+        const cls = isActive
+          ? 'bg-white dark:bg-emerald-500 text-slate-900 dark:text-zinc-950 shadow-sm'
+          : 'text-slate-600 dark:text-zinc-400 hover:text-slate-900 dark:hover:text-white';
+        return `<button type="button" data-ba-id="${item.id}" class="ba-tab-btn px-3 py-1.5 rounded-lg text-xs sm:text-sm font-semibold transition-all ${cls}">${item.tab}</button>`;
+      }).join('');
+
+      const item = TRANSFORMATIONS.find(t => t.id === activeTransformationId) || TRANSFORMATIONS[0];
+
+      cardEl.innerHTML = `
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 border-b border-slate-200/80 dark:border-zinc-800 pb-5">
+          <div>
+            <span class="text-xs font-mono uppercase tracking-wider text-slate-500 dark:text-zinc-400">${item.category}</span>
+            <h3 class="text-xl sm:text-2xl font-bold mt-0.5">${item.title}</h3>
+          </div>
+          <div class="flex flex-wrap items-center gap-2">
+            <span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-emerald-500/10 text-emerald-700 dark:text-emerald-400 border border-emerald-500/25 text-xs font-semibold">
+              <i data-lucide="arrow-right-left" class="w-3.5 h-3.5"></i>
+              ${item.shiftBadge}
+            </span>
+            ${item.liveUrl ? `<a href="${item.liveUrl}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-slate-900 dark:bg-zinc-100 text-white dark:text-zinc-950 text-xs font-semibold hover:opacity-90 transition-opacity">Verify Live <i data-lucide="external-link" class="w-3.5 h-3.5"></i></a>` : ''}
+          </div>
+        </div>
+
+        <div class="grid md:grid-cols-2 gap-5">
+          <!-- BEFORE -->
+          <div class="rounded-2xl bg-rose-50/70 dark:bg-rose-950/20 border border-rose-200/80 dark:border-rose-900/50 p-5 space-y-3.5">
+            <div class="flex items-center gap-2.5">
+              <span class="w-7 h-7 rounded-lg bg-rose-500/15 text-rose-600 dark:text-rose-400 flex items-center justify-center shrink-0">
+                <i data-lucide="x-circle" class="w-4 h-4"></i>
+              </span>
+              <h4 class="font-bold text-sm sm:text-base text-rose-900 dark:text-rose-300">${item.beforeTitle}</h4>
+            </div>
+            <ul class="space-y-2.5 text-sm text-slate-700 dark:text-zinc-300">
+              ${item.beforePoints.map(pt => `<li class="flex items-start gap-2.5"><span class="text-rose-500 mt-0.5 shrink-0">✕</span><span>${pt}</span></li>`).join('')}
+            </ul>
+          </div>
+
+          <!-- AFTER -->
+          <div class="rounded-2xl bg-emerald-50/80 dark:bg-emerald-950/25 border border-emerald-200 dark:border-emerald-800/70 p-5 space-y-3.5">
+            <div class="flex items-center gap-2.5">
+              <span class="w-7 h-7 rounded-lg bg-emerald-500/20 text-emerald-700 dark:text-emerald-400 flex items-center justify-center shrink-0">
+                <i data-lucide="check-circle-2" class="w-4 h-4"></i>
+              </span>
+              <h4 class="font-bold text-sm sm:text-base text-emerald-900 dark:text-emerald-300">${item.afterTitle}</h4>
+            </div>
+            <ul class="space-y-2.5 text-sm text-slate-800 dark:text-zinc-200">
+              ${item.afterPoints.map(pt => `<li class="flex items-start gap-2.5"><span class="text-emerald-600 dark:text-emerald-400 mt-0.5 shrink-0">✓</span><span>${pt}</span></li>`).join('')}
+            </ul>
+          </div>
+        </div>
+      `;
+
+      document.querySelectorAll('.ba-tab-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          activeTransformationId = btn.dataset.baId;
+          renderTransformation();
+        });
+      });
+      lucide.createIcons();
+    }
+
+    // Init
+    renderTransformation();
+    renderProjects();
+    lucide.createIcons();
+  </script>
+</body>
+
+</html>
